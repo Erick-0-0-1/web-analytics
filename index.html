@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THE GRID | Modern Co-Living</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Orbitron:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="top-bar">
+        <div class="language-selector">
+          <select id="languageSelect" onchange="changeLanguage(this.value)">
+            <option value="English">🌐 English</option>
+            <option value="Tagalog">🌐 Tagalog</option>
+          </select>
+        </div>
+      </div>
+
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <a href="#home">
+              <h1 class="logo-text">THE GRID</h1>
+            </a>
+          </div>
+
+          <div class="nav-menu">
+            <a href="#home" class="nav-link">About</a>
+            <a href="rooms.html" class="nav-link">Rooms</a>
+            <a href="amenities.html" class="nav-link">Amenities</a>
+            <a href="#" class="nav-link">Community</a>
+            <a href="#" class="nav-link">Location</a>
+            <a href="#" class="nav-link">Events</a>
+            <a href="#" class="nav-link">Gallery</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a href="rooms.html#rooms-inquiry" class="nav-link">Book Now</a>
+          </div>
+
+          <div class="search-container">
+            <input type="text" placeholder="Search" class="search-input" />
+            <button class="search-button">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 0 0 1.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 0 0-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 0 0 5.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ======================================================
+         HERO SLIDER
+    ====================================================== -->
+    <div class="hero-slider" id="home">
+      <div class="slide active">
+        <div class="slide-content">
+          <h2 class="slide-title">EXPERIENCE THE BEST<br />OF CO-LIVING</h2>
+          <p class="slide-subtitle">Community. Kinship. Urban Living.</p>
+          <a href="rooms.html" class="cta-button">DISCOVER MORE</a>
+        </div>
+        <div
+          class="slide-bg"
+          style="background-image: url(&quot;img/img2.jpg&quot;)"
+        ></div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-content">
+          <div class="text-content">
+            <h2 class="slide-title">YOUR URBAN<br />SANCTUARY</h2>
+            <p class="slide-description">
+              The Grid Co-Living is the working professional's solution to
+              city-wide traffic and transportation woes. With a holistic
+              approach to urban living, rest assured that our space is the
+              perfect hub for work and play, promoting a sense of balance and
+              synergy for residents.
+            </p>
+            <a href="#contact" class="cta-button">JOIN THE COMMUNITY</a>
+          </div>
+        </div>
+        <div
+          class="slide-bg"
+          style="background-image: url(&quot;img/img3.jpg&quot;)"
+        ></div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-content">
+          <div class="text-content">
+            <h2 class="slide-title">COMMUNITY &<br />CONNECTION</h2>
+            <p class="slide-description">
+              The Grid offers practical and sensible accommodations with an
+              array of communal facilities. It is by design that our small slice
+              of the city fosters a sense of community and kinship. So what are
+              you waiting for? Hop into The Grid!
+            </p>
+            <a href="#contact" class="cta-button">GET IN TOUCH</a>
+          </div>
+        </div>
+        <div
+          class="slide-bg"
+          style="background-image: url(&quot;img/img4.jpg&quot;)"
+        ></div>
+      </div>
+
+      <button class="slider-nav prev">&#8249;</button>
+      <button class="slider-nav next">&#8250;</button>
+
+      <div class="slider-dots">
+        <button class="dot active"></button>
+        <button class="dot"></button>
+        <button class="dot"></button>
+      </div>
+    </div>
+
+    <!-- ======================================================
+         AMENITIES PREVIEW
+    ====================================================== -->
+    <section class="amenities-section" id="amenities">
+      <div class="container">
+        <h2>World-Class Amenities</h2>
+        <div class="facilities-grid">
+          <a href="amenities.html#pool" class="facility-card">
+            <img src="img/img5.jpg" alt="Rooftop Swimming Pool" />
+            <h3>Rooftop Swimming Pool</h3>
+            <p>
+              Take a refreshing dip in our rooftop pool while enjoying panoramic
+              city views.
+            </p>
+          </a>
+
+          <a href="amenities.html#gym" class="facility-card">
+            <img src="img/img6.jpg" alt="Fitness Center" />
+            <h3>Fitness Center</h3>
+            <p>
+              Stay fit in our fully-equipped modern gym with state-of-the-art
+              equipment and training areas.
+            </p>
+          </a>
+
+          <a href="amenities.html#study-lounge" class="facility-card">
+            <img src="img/img8.jpg" alt="Study & Work Lounge" />
+            <h3>Study & Work Lounge</h3>
+            <p>
+              Focus and be productive in our dedicated work spaces with
+              high-speed internet and comfortable seating.
+            </p>
+          </a>
+
+          <a href="amenities.html#dorm-rooms" class="facility-card">
+            <img src="img/img_1.png" alt="Modern Dorm Room" />
+            <h3>Modern Dorm Rooms</h3>
+            <p>
+              Comfortable and well-designed living spaces that feel like home,
+              complete with modern amenities.
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="room-showcase" id="rooms">
+      <div class="container" style="padding-bottom: 40px">
+        <h2>Our Rooms</h2>
+        <p
+          style="
+            max-width: 720px;
+            margin: -30px auto 0;
+            text-align: center;
+            color: #ffffff;
+            font-size: 1.05rem;
+            line-height: 1.9;
+          "
+        >
+          Every room at The Grid is designed with the modern urban dweller in
+          mind — balancing private comfort with the vibrant energy of communal
+          living. Whether you're a fresh graduate, a remote worker, or a
+          seasoned professional, you'll find your perfect base here.
+        </p>
+      </div>
+
+      <div class="room-detail-layout">
+        <div class="room-gallery">
+          <div class="main-img">
+            <img src="img/img_1.png" alt="Single Unit — Main View" />
+          </div>
+          <div class="thumb">
+            <img src="img/img2.jpg" alt="Single Unit — Detail View 1" />
+          </div>
+          <div class="thumb">
+            <img src="img/img3.jpg" alt="Single Unit — Detail View 2" />
+          </div>
+        </div>
+
+        <div class="room-info">
+          <span class="room-tag">Available Now</span>
+          <h2>Single Unit</h2>
+
+          <p>
+            The perfect solution for young professionals and students that want
+            to experience co-living but need a little bit more privacy. Our
+            Single Units are akin to small studios that allow residents to focus
+            on their daily tasks and jump back into communal spaces at a
+            moment's notice!
+          </p>
+          <p>
+            Each unit comes fully furnished with everything you need to hit the
+            ground running — just bring your essentials and make it your own.
+          </p>
+
+          <div class="room-pricing">
+            <span class="price-amount">₱18,000</span>
+            <span class="price-label"
+              >/ month &nbsp;·&nbsp; All utilities included</span
+            >
+          </div>
+
+          <div class="features-section">
+            <h3>Features &amp; Amenities</h3>
+            <div class="features-grid">
+              <div class="feature-item">
+                <span class="feature-icon">🛏️</span>
+                <span>Loft-style bed</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">💺</span>
+                <span>Study desk &amp; chair</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">🪟</span>
+                <span>Large windows</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">❄️</span>
+                <span>Air conditioning</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">📶</span>
+                <span>High-speed WiFi</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon">🔌</span>
+                <span>Multiple power outlets</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="room-cta-group">
+            <a href="rooms.html#rooms-inquiry" class="cta-button"
+              >Inquire Today</a
+            >
+            <a href="amenities.html" class="btn-outline">Explore Amenities</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         CONTACT SECTION
+    ====================================================== -->
+    <section id="contact" style="padding: 80px 0">
+      <div class="contact-layout">
+        <div class="contact-info-panel">
+          <h2>Let's Talk</h2>
+          <p>
+            Whether you're ready to move in, just exploring your options, or
+            have a question about community life at The Grid — we're here for
+            it. Fill in the form or reach us directly.
+          </p>
+
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">📞</div>
+            <div class="contact-detail-text">
+              <h4>Phone</h4>
+              <a href="tel:+63288880777">+632 8888 0777</a>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">✉️</div>
+            <div class="contact-detail-text">
+              <h4>Email</h4>
+              <a href="mailto:hello@thegridcoliving.com"
+                >hello@thegridcoliving.com</a
+              >
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">📍</div>
+            <div class="contact-detail-text">
+              <h4>Address</h4>
+              <p>
+                The Grid Co-Living<br />Makati City, Metro Manila<br />Philippines
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">🕐</div>
+            <div class="contact-detail-text">
+              <h4>Office Hours</h4>
+              <p>Mon – Fri: 9:00 AM – 6:00 PM<br />Sat: 10:00 AM – 3:00 PM</p>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-chip">Facebook</a>
+            <a href="#" class="social-chip">Instagram</a>
+            <a href="#" class="social-chip">LinkedIn</a>
+            <a href="#" class="social-chip">TikTok</a>
+            <a href="#" class="social-chip">Viber</a>
+          </div>
+        </div>
+
+        <div class="contact-form-panel">
+          <h3>Send Us a Message</h3>
+          <p class="form-subhead">
+            We typically reply within one business day.
+          </p>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input
+                  type="text"
+                  id="firstName"
+                  name="firstName"
+                  placeholder="Juan"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input
+                  type="text"
+                  id="lastName"
+                  name="lastName"
+                  placeholder="dela Cruz"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="juan@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+63 9XX XXX XXXX"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="inquiry">Type of Inquiry</label>
+              <select id="inquiry" name="inquiry" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="room">Room Availability &amp; Rates</option>
+                <option value="tour">Schedule a Tour</option>
+                <option value="amenity">Amenity Access</option>
+                <option value="billing">Billing &amp; Payments</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Tell us a little about what you're looking for…"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">✅</div>
+            <h4>Message Received!</h4>
+            <p>
+              Thank you for reaching out. A member of our team will get back to
+              you shortly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         NEWSLETTER
+    ====================================================== -->
+    <section class="newsletter-section">
+      <div class="newsletter-overlay"></div>
+      <div class="container">
+        <div class="newsletter-content">
+          <h2>Stay Updated</h2>
+          <p>
+            Subscribe to our newsletter and be the first to know about our
+            latest offers, events, and community updates.
+          </p>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <div class="form-group">
+              <input type="text" placeholder="Full Name" required />
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Email Address" required />
+            </div>
+            <button type="submit" class="cta-button">Subscribe Now</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         FOOTER
+    ====================================================== -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>VISITOR INFORMATION</h3>
+          <ul>
+            <li><a href="#">Getting Here</a></li>
+            <li><a href="#">Company Information</a></li>
+            <li><a href="#">Awards</a></li>
+            <li><a href="#">The Grid Foundation</a></li>
+            <li><a href="#">Media Center</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Procurement</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>STAY</h3>
+          <ul>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="rooms.html#suite">Suites</a></li>
+            <li><a href="rooms.html#shared-spaces">Shared Spaces</a></li>
+            <li><a href="amenities.html">Facilities</a></li>
+          </ul>
+
+          <h3>SHOP</h3>
+          <ul>
+            <li><a href="#">The Promenade</a></li>
+            <li><a href="#">Convenience Store</a></li>
+            <li><a href="#">Gift Shop</a></li>
+          </ul>
+
+          <h3>DEALS</h3>
+        </div>
+
+        <div class="footer-section">
+          <h3>PLAY</h3>
+          <ul>
+            <li><a href="#">Community Events</a></li>
+            <li><a href="#">Activities Program</a></li>
+          </ul>
+
+          <h3>RELAX</h3>
+          <ul>
+            <li><a href="amenities.html#pool">The Wellness Center</a></li>
+            <li><a href="amenities.html#gym">Fitness Studio</a></li>
+          </ul>
+
+          <h3>EVENTS</h3>
+        </div>
+
+        <div class="footer-section">
+          <h3>FOLLOW US ON SOCIAL</h3>
+          <div class="social-icons">
+            <a href="#" class="social-icon">Facebook</a>
+            <a href="#" class="social-icon">LinkedIn</a>
+            <a href="#" class="social-icon">Instagram</a>
+            <a href="#" class="social-icon">YouTube</a>
+            <a href="#" class="social-icon">TikTok</a>
+            <a href="#" class="social-icon">Viber</a>
+          </div>
+
+          <h3>CONTACT US</h3>
+          <div class="contact-info">
+            <p><a href="tel:+63288880777">+632 8888 0777</a></p>
+            <p><a href="#contact">Send a message</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; THE GRID 2024. ALL RIGHTS RESERVED.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Internet Fraud and Scam Alert</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ======================================================
+         MODALS
+    ====================================================== -->
+
+    <!-- Pool Modal -->
+    <div id="poolModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal" onclick="closePoolModal()">&times;</span>
+        <div class="unit-details">
+          <div class="unit-image">
+            <img src="img/img5.jpg" alt="Rooftop Swimming Pool" />
+          </div>
+          <div class="unit-info">
+            <h2>Rooftop Swimming Pool</h2>
+            <p>
+              Unwind in our rooftop swimming pool after a long day at work, or
+              make the most of sunny mornings over the weekend! Whatever your
+              schedule, we've got you covered.
+            </p>
+            <p>
+              At The Grid Co-Living, your leisure time matters to us. That's why
+              we've made it a priority to give you easy access to great
+              facilities that help you relax and recharge.
+            </p>
+            <div class="features-section">
+              <h3>Pool Features</h3>
+              <div class="features-grid">
+                <div class="feature-item">
+                  <span class="feature-icon">🏊‍♂️</span><span>Infinity Pool</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">🌅</span
+                  ><span>City Skyline View</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">🛋️</span><span>Lounging Area</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">☂️</span><span>Sun Beds</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">🌴</span
+                  ><span>Poolside Garden</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">🎵</span><span>Ambient Music</span>
+                </div>
+              </div>
+            </div>
+            <a
+              href="#contact"
+              class="cta-button inquire-btn"
+              onclick="closePoolModal()"
+              >Book Pool Access</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gym Modal -->
+    <div id="gymModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal" onclick="closeGymModal()">&times;</span>
+        <div class="unit-details">
+          <div class="unit-image">
+            <img src="img/img6.jpg" alt="Fitness Center" />
+          </div>
+          <div class="unit-info">
+            <h2>Fitness Center</h2>
+            <p>
+              Keep up with your fitness routine even on busy days! Sneak in a
+              quick workout at our fully-equipped gym before heading to the
+              office. Staying in shape has never been easier.
+            </p>
+            <p>
+              Amp up the fun and crush your workouts by grabbing a roomie and
+              motivating each other to reach those fitness goals!
+            </p>
+            <div class="features-section">
+              <h3>Features &amp; Equipment</h3>
+              <div class="features-grid">
+                <div class="feature-item">
+                  <span class="feature-icon">💪</span><span>Free Weights</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">🏃</span
+                  ><span>Cardio Equipment</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">🎯</span><span>Training Area</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">❄️</span
+                  ><span>Air Conditioned</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">🎵</span><span>Sound System</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">⏰</span><span>24/7 Access</span>
+                </div>
+              </div>
+            </div>
+            <a
+              href="#contact"
+              class="cta-button inquire-btn"
+              onclick="closeGymModal()"
+              >Start Your Fitness Journey</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Study Modal -->
+    <div id="studyModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal" onclick="closeStudyModal()">&times;</span>
+        <div class="unit-details">
+          <div class="unit-image">
+            <img src="img/img8.jpg" alt="Study &amp; Work Lounge" />
+          </div>
+          <div class="unit-info">
+            <h2>Study &amp; Work Lounge</h2>
+            <p>
+              Located at the 2nd floor of The Grid Co-Living, our communal
+              lounge is fitted with multiple desks, nooks, and seating areas,
+              making it the ideal hub to boost your productivity.
+            </p>
+            <p>
+              Brainstorm with your neighbors, perfect your next presentation, or
+              hold intimate meetings in a stylish and collaborative environment.
+            </p>
+            <div class="features-section">
+              <h3>Features &amp; Amenities</h3>
+              <div class="features-grid">
+                <div class="feature-item">
+                  <span class="feature-icon">💻</span
+                  ><span>High-Speed WiFi</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">🪑</span
+                  ><span>Ergonomic Seating</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">📚</span><span>Study Nooks</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">☕</span
+                  ><span>Coffee Station</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">🔌</span><span>Power Outlets</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">❄️</span
+                  ><span>Air Conditioned</span>
+                </div>
+              </div>
+            </div>
+            <a
+              href="#contact"
+              class="cta-button inquire-btn"
+              onclick="closeStudyModal()"
+              >Book Your Space</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Single Unit Modal -->
+    <div id="singleUnitModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal" onclick="closeSingleUnitModal()"
+          >&times;</span
+        >
+        <div class="unit-details">
+          <div class="unit-image">
+            <img src="img/img_1.png" alt="Single Unit" />
+          </div>
+          <div class="unit-info">
+            <h2>Single Unit</h2>
+            <p>
+              The perfect solution for young professionals and students that
+              want to experience co-living but need a little bit more privacy.
+              Our Single Units are akin to small studios.
+            </p>
+            <p>
+              Each unit comes fully furnished with everything you need to hit
+              the ground running — just bring your essentials and make it your
+              own.
+            </p>
+            <div class="features-section">
+              <h3>Features &amp; Amenities</h3>
+              <div class="features-grid">
+                <div class="feature-item">
+                  <span class="feature-icon">🛏️</span
+                  ><span>Loft-style bed</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">💺</span
+                  ><span>Study desk &amp; chair</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">🪟</span><span>Large windows</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">❄️</span
+                  ><span>Air conditioning</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">📶</span
+                  ><span>High-speed WiFi</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-icon">🔌</span
+                  ><span>Multiple power outlets</span>
+                </div>
+              </div>
+            </div>
+            <div
+              style="
+                margin: 20px 0;
+                padding: 16px;
+                background: #f9f9f9;
+                border-left: 4px solid #4a90e2;
+                border-radius: 8px;
+              "
+            >
+              <span style="font-size: 1.8rem; font-weight: 600; color: #333"
+                >₱18,000</span
+              >
+              <span style="color: #888; font-size: 0.95rem">
+                / month &nbsp;·&nbsp; All utilities included</span
+              >
+            </div>
+            <a
+              href="rooms.html#rooms-inquiry"
+              class="cta-button inquire-btn"
+              onclick="closeSingleUnitModal()"
+              >Inquire Today</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

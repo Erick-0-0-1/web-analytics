@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amenities | THE GRID Co-Living</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Orbitron:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="amenities-page">
+    <header>
+      <div class="top-bar">
+        <div class="language-selector">
+          <select id="languageSelect" onchange="changeLanguage(this.value)">
+            <option value="English">🌐 English</option>
+            <option value="Tagalog">🌐 Tagalog</option>
+          </select>
+        </div>
+      </div>
+
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <a href="index.html#home">
+              <h1 class="logo-text">THE GRID</h1>
+            </a>
+          </div>
+
+          <div class="nav-menu">
+            <a href="index.html#home" class="nav-link">About</a>
+            <a href="rooms.html" class="nav-link">Rooms</a>
+            <a href="amenities.html" class="nav-link active">Amenities</a>
+            <a href="#" class="nav-link">Community</a>
+            <a href="#" class="nav-link">Location</a>
+            <a href="#" class="nav-link">Events</a>
+            <a href="#" class="nav-link">Gallery</a>
+            <a href="index.html#contact" class="nav-link">Contact</a>
+            <a href="rooms.html#rooms-inquiry" class="nav-link">Book Now</a>
+          </div>
+
+          <div class="search-container">
+            <input type="text" placeholder="Search" class="search-input" />
+            <button class="search-button" aria-label="Search">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 0 0 1.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 0 0-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 0 0 5.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero amenities-hero full-screen-page-hero">
+        <div
+          class="page-hero-bg"
+          style="background-image: url(&quot;img/img5.jpg&quot;)"
+        ></div>
+        <div class="page-hero-content">
+          <h1>Amenities</h1>
+          <p>Recharge, focus, connect, and live well inside The Grid.</p>
+          <a href="#amenities-list" class="cta-button">Explore Amenities</a>
+        </div>
+      </section>
+
+      <section class="amenities-intro" id="amenities-list">
+        <div class="container">
+          <h2>World-Class Amenities</h2>
+          <p class="section-lead">
+            The Grid is designed around the everyday rhythm of city life:
+            productive mornings, quick workouts, quiet focus blocks, restorative
+            evenings, and comfortable rooms that make co-living feel easy.
+          </p>
+        </div>
+      </section>
+
+      <section class="amenities-detail-list" aria-label="Amenity details">
+        <article class="amenity-block" id="pool">
+          <div class="amenity-layout">
+            <div class="amenity-image">
+              <img src="img/img5.jpg" alt="Rooftop Swimming Pool" />
+            </div>
+            <div class="amenity-info">
+              <span class="section-eyebrow">Rooftop Retreat</span>
+              <h2>Rooftop Swimming Pool</h2>
+              <p>
+                Take a refreshing dip above the city and unwind with panoramic
+                skyline views. The rooftop pool gives residents a calm place to
+                cool down after work, enjoy sunny mornings, or meet neighbors
+                in a relaxed setting.
+              </p>
+              <p>
+                Designed as a leisure zone, the pool area balances open-air
+                relaxation with the convenience of having resort-style amenities
+                right where you live.
+              </p>
+              <div class="features-section">
+                <h3>Pool Features</h3>
+                <div class="features-grid">
+                  <div class="feature-item">
+                    <span class="feature-icon">Pool</span>
+                    <span>Rooftop swimming area</span>
+                  </div>
+                  <div class="feature-item">
+                    <span class="feature-icon">View</span>
+                    <span>City skyline views</span>
+                  </div>
+                  <div class="feature-item">
+                    <span class="feature-icon">Lounge</span>
+                    <span>Comfortable lounging zone</span>
+                  </div>
+                  <div class="feature-item">
+                    <span class="feature-icon">Sun</span>
+                    <span>Sun beds and open-air seating</span>
+                  </div>
+                </div>
+              </div>
+              <a href="index.html#contact" class="cta-button">Learn More</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="amenity-block" id="gym">
+          <div class="amenity-layout">
+            <div class="amenity-image">
+              <img src="img/img6.jpg" alt="Fitness Center" />
+            </div>
+            <div class="amenity-info">
+              <span class="section-eyebrow">Wellness</span>
+              <h2>Fitness Center</h2>
+              <p>
+                Keep your fitness routine close to home with a modern gym built
+                for quick daily workouts, strength sessions, and cardio blocks
+                before or after work.
+              </p>
+              <p>
+                The fitness center is fully equipped for residents who want
+                convenience without giving up structure, energy, or a dedicated
+                training environment.
+              </p>
+              <div class="features-section">
+                <h3>Features &amp; Equipment</h3>
+                <div class="features-grid">
+                  <div class="feature-item">
+                    <span class="feature-icon">Lift</span>
+                    <span>Free weights</span>
+                  </div>
+                  <div class="feature-item">
+                    <span class="feature-icon">Run</span>
+                    <span>Cardio equipment</span>
+                  </div>
+                  <div class="feature-item">
+                    <span class="feature-icon">Train</span>
+                    <span>Functional training area</span>
+                  </div>
+                  <div class="feature-item">
+                    <span class="feature-icon">Cool</span>
+                    <span>Air conditioned space</span>
+                  </div>
+                </div>
+              </div>
+              <a href="index.html#contact" class="cta-button">Inquire</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="amenity-block" id="study-lounge">
+          <div class="amenity-layout">
+            <div class="amenity-image">
+              <img src="img/img8.jpg" alt="Study and Work Lounge" />
+            </div>
+            <div class="amenity-info">
+              <span class="section-eyebrow">Focus Space</span>
+              <h2>Study &amp; Work Lounge</h2>
+              <p>
+                Focus, brainstorm, or hold small meetings in a dedicated lounge
+                fitted with desks, nooks, and comfortable seating. It is built
+                for residents who need more than a bedroom to do their best
+                work.
+              </p>
+              <p>
+                Whether you are preparing a presentation, joining a video call,
+                or studying late, the lounge gives you a quieter zone with the
+                energy of a shared community nearby.
+              </p>
+              <div class="features-section">
+                <h3>Features &amp; Amenities</h3>
+                <div class="features-grid">
+                  <div class="feature-item">
+                    <span class="feature-icon">WiFi</span>
+                    <span>High-speed internet</span>
+                  </div>
+                  <div class="feature-item">
+                    <span class="feature-icon">Seat</span>
+                    <span>Ergonomic seating</span>
+                  </div>
+                  <div class="feature-item">
+                    <span class="feature-icon">Desk</span>
+                    <span>Study nooks and desks</span>
+                  </div>
+                  <div class="feature-item">
+                    <span class="feature-icon">Power</span>
+                    <span>Convenient power outlets</span>
+                  </div>
+                </div>
+              </div>
+              <a href="index.html#contact" class="cta-button">Learn More</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="amenity-block" id="dorm-rooms">
+          <div class="amenity-layout">
+            <div class="amenity-image">
+              <img src="img/img_1.png" alt="Modern Dorm Rooms" />
+            </div>
+            <div class="amenity-info">
+              <span class="section-eyebrow">Living Spaces</span>
+              <h2>Modern Dorm Rooms</h2>
+              <p>
+                Comfortable, furnished rooms make The Grid easy to move into
+                and easy to settle into. Each space is planned for practical
+                storage, daily comfort, and a clean modern look.
+              </p>
+              <p>
+                Room layouts support different resident needs, from private
+                Single Units to larger Suites and value-focused Shared Spaces,
+                all with access to The Grid's communal amenities.
+              </p>
+              <div class="features-section">
+                <h3>Room Comforts</h3>
+                <div class="features-grid">
+                  <div class="feature-item">
+                    <span class="feature-icon">Bed</span>
+                    <span>Furnished sleeping area</span>
+                  </div>
+                  <div class="feature-item">
+                    <span class="feature-icon">Desk</span>
+                    <span>Study-ready setup</span>
+                  </div>
+                  <div class="feature-item">
+                    <span class="feature-icon">Air</span>
+                    <span>Air conditioning</span>
+                  </div>
+                  <div class="feature-item">
+                    <span class="feature-icon">WiFi</span>
+                    <span>High-speed WiFi access</span>
+                  </div>
+                </div>
+              </div>
+              <a href="index.html#contact" class="cta-button">Inquire</a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>VISITOR INFORMATION</h3>
+          <ul>
+            <li><a href="#">Getting Here</a></li>
+            <li><a href="#">Company Information</a></li>
+            <li><a href="#">Awards</a></li>
+            <li><a href="#">The Grid Foundation</a></li>
+            <li><a href="#">Media Center</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Procurement</a></li>
+            <li><a href="index.html#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>STAY</h3>
+          <ul>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="rooms.html#suite">Suites</a></li>
+            <li><a href="rooms.html#shared-spaces">Shared Spaces</a></li>
+            <li><a href="amenities.html">Facilities</a></li>
+          </ul>
+
+          <h3>SHOP</h3>
+          <ul>
+            <li><a href="#">The Promenade</a></li>
+            <li><a href="#">Convenience Store</a></li>
+            <li><a href="#">Gift Shop</a></li>
+          </ul>
+
+          <h3>DEALS</h3>
+        </div>
+
+        <div class="footer-section">
+          <h3>PLAY</h3>
+          <ul>
+            <li><a href="#">Community Events</a></li>
+            <li><a href="#">Activities Program</a></li>
+          </ul>
+
+          <h3>RELAX</h3>
+          <ul>
+            <li><a href="amenities.html#pool">The Wellness Center</a></li>
+            <li><a href="amenities.html#gym">Fitness Studio</a></li>
+          </ul>
+
+          <h3>EVENTS</h3>
+        </div>
+
+        <div class="footer-section">
+          <h3>FOLLOW US ON SOCIAL</h3>
+          <div class="social-icons">
+            <a href="#" class="social-icon">Facebook</a>
+            <a href="#" class="social-icon">LinkedIn</a>
+            <a href="#" class="social-icon">Instagram</a>
+            <a href="#" class="social-icon">YouTube</a>
+            <a href="#" class="social-icon">TikTok</a>
+            <a href="#" class="social-icon">Viber</a>
+          </div>
+
+          <h3>CONTACT US</h3>
+          <div class="contact-info">
+            <p><a href="tel:+63288880777">+632 8888 0777</a></p>
+            <p><a href="index.html#contact">Send a message</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; THE GRID 2024. ALL RIGHTS RESERVED.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Internet Fraud and Scam Alert</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
