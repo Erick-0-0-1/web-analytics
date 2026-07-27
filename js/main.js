@@ -2,7 +2,60 @@ const slides = document.querySelectorAll('.slide');
 const dots = document.querySelectorAll('.dot');
 const prevBtn = document.querySelector('.prev');
 const nextBtn = document.querySelector('.next');
+const navToggle = document.querySelector('.nav-toggle');
+const navMenu = document.querySelector('.nav-menu');
+const navToggleInput = document.querySelector('.nav-toggle-input');
 let currentSlide = 0;
+
+function closeMobileNavigation() {
+    if (!navToggle || !navMenu) {
+        return;
+    }
+
+    navMenu.classList.remove('is-open');
+    navToggle.classList.remove('is-open');
+    if (navToggleInput) {
+        navToggleInput.checked = false;
+    }
+    navToggle.setAttribute('aria-expanded', 'false');
+    navToggle.setAttribute('aria-label', 'Open navigation');
+}
+
+function toggleMobileNavigation(toggle = navToggle) {
+    if (!toggle || !navMenu) {
+        return;
+    }
+
+    const isOpen = navMenu.classList.toggle('is-open');
+
+    toggle.classList.toggle('is-open', isOpen);
+    if (navToggleInput) {
+        navToggleInput.checked = isOpen;
+    }
+    toggle.setAttribute('aria-expanded', String(isOpen));
+    toggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+}
+
+window.toggleMobileNavigation = toggleMobileNavigation;
+
+if (navToggle && navMenu) {
+    const syncMobileNav = () => {
+        const isMobile = window.matchMedia('(max-width: 768px)').matches;
+
+        navToggle.style.display = isMobile ? 'flex' : '';
+
+        if (!isMobile) {
+            closeMobileNavigation();
+        }
+    };
+
+    syncMobileNav();
+    window.addEventListener('resize', syncMobileNav);
+
+    navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', closeMobileNavigation);
+    });
+}
 
 function showSlide(index) {
     if (!slides.length || !dots.length) {
